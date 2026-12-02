@@ -29,7 +29,8 @@ print(df.head())
 ```
 
 ## Output:
-"C:\Users\dharu\Pictures\Screenshots\Screenshot 2026-02-27 152144.png"
+<img width="1227" height="298" alt="image" src="https://github.com/user-attachments/assets/09bc7266-4e03-44f9-814b-35b023690f08" />
+
 
 
 ## Result:
