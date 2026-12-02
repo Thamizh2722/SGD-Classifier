@@ -6,11 +6,12 @@ To write a program to predict the type of species of the Iris flower using the S
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
-## Algorithm
-1. 
-2. 
-3. 
-4. 
+## Algorithm:
+
+1. Import the required libraries and load the Iris dataset.
+2. Convert the Iris dataset into a Pandas DataFrame and add the target species column.
+3. Display the first five records of the dataset.
+4. Print the dataset to verify the Iris flower data.
 
 ## Program:
 ```
